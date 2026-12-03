@@ -1,0 +1,19 @@
+# Ready Electric
+
+Luxury, premium and animated single-page website for the keyword **"ready electric"**.
+
+## Files
+- `index.html` – Full page with 1000+ word semantic article, H1/H2/H3 headings, inline SVG images, FAQ and schema markup.
+- `robots.txt` – Allows all crawlers and points to the sitemap.
+- `sitemap.xml` – Sitemap for the home page.
+- `README.md` – This file.
+
+## Setup
+1. Replace `https://www.yourdomain.com/` with your real domain in `index.html` (canonical and schema), `robots.txt` and `sitemap.xml`.
+2. Upload all files to the root folder of your website.
+3. Submit `sitemap.xml` in Google Search Console.
+
+## Notes
+- Images are inline SVG, so they load instantly with no external requests.
+- Theme: midnight navy and champagne gold with shimmer, float and scroll-reveal animations.
+- No phone number or call button is included.
